@@ -1,0 +1,60 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not paste real hostnames, addresses, context names, URLs or credentials.**
+        Replace them with synthetic ones (`example.com`, `staging`, `203.0.113.7`).
+        For a security problem use a private report instead; see the link above.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If the problem shows in demo mode (`opsdeck demo`), say so.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options: [Widget, Daemon, CLI, Nix packaging, Documentation, Not sure]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OpsDeck version or commit
+      placeholder: "0.1.0 or a commit hash"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Distribution and Plasma version
+      placeholder: "NixOS 26.11, Plasma 6.5"
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "`opsdeck doctor` output"
+      description: Its output is sanitized, but read it before you post it. Add `--demo` if you use demo data.
+      render: text
+  - type: textarea
+    id: logs
+    attributes:
+      label: Daemon log
+      description: Start the daemon with `OPSDECK_LOG=debug` and paste the relevant lines, with private values replaced.
+      render: text

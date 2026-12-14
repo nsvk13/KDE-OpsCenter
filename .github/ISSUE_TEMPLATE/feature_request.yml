@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest an improvement or a new provider
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        OpsDeck stays small, offline by default and read-only unless an action is
+        explicitly configured. Keep that in mind when describing the idea.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What do you want to know or do at a glance that you cannot today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: How it would look in the panel or popup, and what data it needs.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and privacy
+      description: What you tried instead, and what the feature would have to hide in privacy mode.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to work on this myself
