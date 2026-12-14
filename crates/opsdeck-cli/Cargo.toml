@@ -1,0 +1,26 @@
+[package]
+name = "opsdeck-cli"
+description = "Command-line client of the OpsDeck daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "opsdeck"
+path = "src/main.rs"
+
+[dependencies]
+opsdeck-core.workspace = true
+opsdeck-daemon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio = { workspace = true, features = ["macros", "rt", "time"] }
+zbus.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["macros", "rt"] }
+
+[lints]
+workspace = true
