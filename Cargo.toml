@@ -1,0 +1,37 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/opsdeck-core",
+    "crates/opsdeck-providers",
+    "crates/opsdeck-daemon",
+    "crates/opsdeck-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "GPL-3.0-or-later"
+publish = false
+
+[workspace.dependencies]
+opsdeck-core = { path = "crates/opsdeck-core" }
+opsdeck-providers = { path = "crates/opsdeck-providers" }
+opsdeck-daemon = { path = "crates/opsdeck-daemon" }
+futures-util = { version = "0.3", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", default-features = false }
+tracing = { version = "0.1", default-features = false, features = ["std"] }
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "std"] }
+zbus = { version = "6.6", default-features = false, features = ["proxy", "service", "tokio"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+redundant_clone = "warn"
+clone_on_copy = "warn"
+unnecessary_to_owned = "warn"
+await_holding_lock = "warn"
