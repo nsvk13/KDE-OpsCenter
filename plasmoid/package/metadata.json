@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "OpsDeck contributors"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Kubernetes context, VPN and host health at a glance",
+        "Icon": "utilities-system-monitor",
+        "Id": "io.github.opsdeck.opsdeck",
+        "License": "GPL-3.0-or-later",
+        "Name": "OpsDeck",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.4"
+}

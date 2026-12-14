@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="useDemoDaemon" type="Bool">
+      <label>Show synthetic data from the demo daemon instead of the live daemon.</label>
+      <default>false</default>
+    </entry>
+    <entry name="showLabels" type="Bool">
+      <label>Show text labels next to the icons in the panel.</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>
