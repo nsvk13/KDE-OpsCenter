@@ -1,0 +1,13 @@
+[package]
+name = "opsdeck-providers"
+description = "Status providers of the OpsDeck daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+opsdeck-core.workspace = true
+
+[lints]
+workspace = true
