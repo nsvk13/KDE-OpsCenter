@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "daemon": {
+    "version": "<img src=\"@TRAP_URL@version.png\"> ![canary](@TRAP_URL@version-md.png)",
+    "mode": "demo",
+    "instance_id": "markup-fixture",
+    "started_at": 1700000000
+  },
+  "generation": 1,
+  "generated_at": 1700000060,
+  "attention": "critical",
+  "providers": [
+    {
+      "id": "kubernetes",
+      "kind": "kubernetes",
+      "name": "<img src=\"@TRAP_URL@kubernetes-name.png\"> ![canary](@TRAP_URL@kubernetes-name-md.png)",
+      "status": "ok",
+      "freshness": "fresh",
+      "attention": "warning",
+      "last_attempt": 1700000050,
+      "last_success": 1700000050,
+      "kubernetes": {
+        "context": "<img src=\"@TRAP_URL@context.png\"> ![canary](@TRAP_URL@context-md.png)",
+        "namespace": "<img src=\"@TRAP_URL@namespace.png\"> ![canary](@TRAP_URL@namespace-md.png)",
+        "production": true
+      }
+    },
+    {
+      "id": "vpn",
+      "kind": "vpn",
+      "name": "<img src=\"@TRAP_URL@vpn-name.png\"> ![canary](@TRAP_URL@vpn-name-md.png)",
+      "status": "failed",
+      "freshness": "stale",
+      "attention": "warning",
+      "last_attempt": 1700000055,
+      "last_success": 1700000000,
+      "error": {
+        "kind": "timeout",
+        "message": "<img src=\"@TRAP_URL@vpn-error.png\"> ![canary](@TRAP_URL@vpn-error-md.png)"
+      },
+      "vpn": {
+        "state": "connected"
+      }
+    },
+    {
+      "id": "host",
+      "kind": "host",
+      "name": "<img src=\"@TRAP_URL@host-name.png\"> ![canary](@TRAP_URL@host-name-md.png)",
+      "status": "failed",
+      "freshness": "missing",
+      "attention": "critical",
+      "last_attempt": 1700000058,
+      "error": {
+        "kind": "unreachable",
+        "message": "<img src=\"@TRAP_URL@host-error.png\"> ![canary](@TRAP_URL@host-error-md.png)"
+      }
+    }
+  ]
+}
